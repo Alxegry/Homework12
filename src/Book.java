@@ -1,0 +1,23 @@
+public class Book {
+    private String bookName;
+    private Author author;
+    private int publishingYear;
+    public Book(String name, Author author, int publishingYear) {
+        this.bookName = name;
+        this.author = author;
+        this.publishingYear = publishingYear;
+    }
+
+    public String getBookName() {
+        return bookName;
+    }
+    public Author getAuthor() {
+        return author;
+    }
+    public int getPublishingYear() {
+        return publishingYear;
+    }
+    public void setPublishingYear(int publishingYear) {
+        this.publishingYear = publishingYear;
+    }
+}
